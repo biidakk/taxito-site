@@ -13,10 +13,10 @@ a{color:#006655}.muted{color:#465D68}.card{background:#fff;border:1px solid #D9E
 <body>
 <main>
 <h1>Taxito privacy policy</h1>
-<p class="muted">Last updated: 29 December 2026</p>
+<p class="muted">Last updated: 30 December 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> your records stay on your phone. We have no accounts and keep no copy. A receipt photo or invoice is sent to be read automatically and is not stored by us. No adverts, no tracking.</p>
+<p><strong>In short:</strong> your records stay on your phone. We have no accounts and keep no copy. A receipt photo or invoice is sent to be read automatically and is not stored by us. Information goes to HMRC only if you choose to connect to HMRC. No adverts, no tracking.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -28,18 +28,29 @@ a{color:#006655}.muted{color:#465D68}.card{background:#fff;border:1px solid #D9E
 <li>receipt photos and the details you save with them;</li>
 <li>invoices and their figures;</li>
 <li>lines from bank statements you add, and how you sorted them;</li>
-<li>your VAT settings.</li>
+<li>your VAT settings and VAT number;</li>
+<li>a list of the VAT returns you have sent from the app, and HMRC's permission for the app, if you connect to HMRC.</li>
 </ul>
 <p>There is no Taxito account and no copy of these records on our systems. We cannot see, recover or delete them for you. Bank statements are read on the phone and are never sent to us.</p>
 
 <h2>What is sent off your phone</h2>
 <p>When you add a receipt photo or an invoice, the app sends a copy over an encrypted connection to our reading server, so the figures can be filled in for you. With each file the app also sends a random identifier created when the app was installed. It is not linked to your name, phone number or advertising identifier.</p>
 <p>Our server passes the file to Anthropic PBC, which provides the Claude AI service, and returns the figures to your phone. Our server does not store the file or the figures.</p>
-<p>To prevent misuse, the server counts how many files each app install and each internet address has sent that day. These counts are held in memory only and are cleared every day. The server's log records the time, the type of request, whether it worked, its size and how long it took. It does not record internet addresses or any content.</p>
+<p>To prevent misuse, the server counts how many requests each app install and each internet address has made that day. These counts are held in memory only and are cleared every day. The server's log records the time, the type of request, whether it worked, its size and how long it took. It does not record internet addresses or any content.</p>
 
 <h2>Anthropic</h2>
 <p>Anthropic processes the file on our behalf in order to read it. Anthropic is based in the United States, so the file may be processed outside the UK. Anthropic states that it does not use data sent through its API to train its models without permission, and that it keeps such data only for a limited time. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy information</a> for details.</p>
 <p>Receipts and invoices can include names, addresses or the last digits of a card. If you'd rather not send a document, you can cover those details before taking the photo.</p>
+
+<h2>HMRC</h2>
+<p>Connecting to HMRC is your choice. In the current test version it works only with HMRC's practice system: practice returns can be sent, but never a real VAT return.</p>
+<p>You sign in on HMRC's own page. We never see your HMRC user ID or password. HMRC then gives the app a permission code, which is kept in your phone's secure storage. It passes through our server when you use the connection, but our server does not store it.</p>
+<p>When you ask for your VAT periods or send a return, our server passes these to HMRC and does not store them:</p>
+<ul>
+<li>your VAT number, and the figures you have confirmed;</li>
+<li>details that UK law requires software to send to HMRC to prevent fraud: a random identifier for this app install, your phone's make, model and system version, screen and window size, time zone, the internet and local network addresses of your phone, the connection's port number, and the time these were collected.</li>
+</ul>
+<p>HMRC uses this information under <a href="https://www.gov.uk/government/publications/data-protection-act-dpa-information-hm-revenue-and-customs-hold-about-you">its own privacy notice</a>. To stop, tap "Disconnect HMRC" in the app, which deletes the permission from your phone. You can also withdraw it in your HMRC online account.</p>
 
 <h2>Backups</h2>
 <p>You can save a backup file containing your records and their originals. You choose where it goes, for example your own cloud drive. We never receive it. The file is not protected by a password, so store it somewhere only you can reach.</p>
@@ -48,7 +59,7 @@ a{color:#006655}.muted{color:#465D68}.card{background:#fff;border:1px solid #D9E
 <ul>
 <li>No adverts and no advertising identifiers.</li>
 <li>No analytics or tracking of how you use the app.</li>
-<li>No selling or sharing of your information.</li>
+<li>No selling of your information, and no sharing beyond what is described on this page.</li>
 <li>No access to your contacts or location. The app asks for the camera and your photos only so you can add receipts.</li>
 </ul>
 
@@ -56,12 +67,14 @@ a{color:#006655}.muted{color:#465D68}.card{background:#fff;border:1px solid #D9E
 <p>This policy and our help page are hosted by GitHub, which logs the internet addresses of visitors for security. The Taxito app itself does not use GitHub.</p>
 
 <h2>Why we are allowed to handle this information</h2>
-<p>We handle the file you send, and the short-lived counts described above, because it is necessary to provide the reading feature you asked for and to keep the service safe from misuse (our legitimate interests).</p>
+<p>We handle the file you send, and the short-lived counts described above, because it is necessary to provide the reading feature you asked for and to keep the service safe from misuse (our legitimate interests). If you connect to HMRC, we pass on your VAT information because you ask us to, and the fraud prevention details because the law requires it.</p>
 
 <h2>How long information is kept</h2>
 <ul>
 <li>Records on your phone: until you delete them or delete the app.</li>
 <li>Files sent for reading: not kept by us after the figures are returned.</li>
+<li>Information passed to HMRC: not kept by us. HMRC keeps it under its own rules.</li>
+<li>HMRC's permission: on your phone until you disconnect HMRC. It lasts up to 18 months. On an iPhone it can stay in secure storage after the app is deleted, so disconnect first.</li>
 <li>Daily counts: cleared every day.</li>
 <li>Server log lines (no content, no addresses): kept until newer entries replace them as the log fills up.</li>
 </ul>
